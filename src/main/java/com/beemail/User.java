@@ -4,9 +4,9 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class User {
-    private String id;
-    private String username;
-    private List<Message> inbox = new ArrayList<>();
+    private final String id;
+    private final String username;
+    private final List<Message> inbox = new ArrayList<>();
     private App app;
 
     public User(String id, String username) {
@@ -19,7 +19,32 @@ public class User {
     }
 
 
+    public void sendMessage(App app){
+        App.sendMessage(this);
+    }
+
+
+//Getters
+    public String getId() {
+        return id;
+    }
+
+    public String getUsername() {
+        return username;
+    }
+
+    public List<Message> getInbox() {
+        return inbox;
+    }
+
+    public App getApp() {
+        return app;
+    }
+
+    // Setter
     public void setApp(App app) {
         this.app = app;
     }
+
+
 }

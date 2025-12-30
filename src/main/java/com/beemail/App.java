@@ -9,7 +9,7 @@ public class App {
 
 
     //Empty Constructor
-    private App() {
+    public App() {
     }
 
 
@@ -26,8 +26,12 @@ public class App {
         user.setApp(this);
     }
 
+    public static String sendMessage(User user){
+        user.sendMessage(user.getApp());
+        return "Message sent from user: " +user.getUsername();
 
-    //Users
+    }
+
 
 
 }
