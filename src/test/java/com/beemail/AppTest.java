@@ -18,7 +18,7 @@ public class AppTest {
     }
 
 @Test
-void sAppRunning_multipleInstances () {
+void isAppRunning_multipleInstances () {
     //Assign
     App firstInstance = App.getInstance();
     App secondInstance = App.getInstance();
